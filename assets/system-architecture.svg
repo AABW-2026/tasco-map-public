@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
+  <title id="title">Tasco Map system architecture</title>
+  <desc id="desc">A left to right evidence pipeline from public place signals through knowledge compilation to a grounded map and assistant experience.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset="1" stop-color="#eef5f2"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#17324d" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#35627d"/>
+    </marker>
+    <style>
+      .title { font: 700 34px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #17324d; }
+      .subtitle { font: 400 17px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #526b7a; }
+      .group { font: 700 15px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: 1.3px; text-transform: uppercase; fill: #35627d; }
+      .node { font: 600 17px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #17324d; }
+      .small { font: 400 14px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #526b7a; }
+      .small.inverse { fill: #dceaf1; }
+      .label { font: 600 13px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #35627d; }
+      .line { stroke: #35627d; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dashed { stroke: #6b8d7e; stroke-width: 2.5; stroke-dasharray: 8 8; fill: none; }
+    </style>
+  </defs>
+  <rect width="1600" height="760" rx="28" fill="url(#bg)"/>
+  <text x="80" y="78" class="title">Tasco Map · evidence-first map intelligence</text>
+  <text x="80" y="112" class="subtitle">A bounded evidence pipeline feeding a grounded search, map, and assistant experience</text>
+
+  <rect x="65" y="158" width="270" height="430" rx="22" fill="#ffffff" stroke="#b8d4e3" stroke-width="2" filter="url(#shadow)"/>
+  <text x="95" y="202" class="group">1 · source signals</text>
+  <rect x="95" y="240" width="210" height="82" rx="14" fill="#e8f3f8"/>
+  <text x="200" y="276" class="node" text-anchor="middle">Place and map</text>
+  <text x="200" y="301" class="node" text-anchor="middle">signals</text>
+  <rect x="95" y="348" width="210" height="82" rx="14" fill="#e8f3f8"/>
+  <text x="200" y="384" class="node" text-anchor="middle">Menus and</text>
+  <text x="200" y="409" class="node" text-anchor="middle">offerings</text>
+  <rect x="95" y="456" width="210" height="82" rx="14" fill="#e8f3f8"/>
+  <text x="200" y="492" class="node" text-anchor="middle">Reviews and</text>
+  <text x="200" y="517" class="node" text-anchor="middle">context</text>
+
+  <rect x="385" y="158" width="410" height="430" rx="22" fill="#ffffff" stroke="#b8d4e3" stroke-width="2" filter="url(#shadow)"/>
+  <text x="415" y="202" class="group">2 · knowledge compilation</text>
+  <rect x="415" y="232" width="350" height="62" rx="13" fill="#f3efe4"/>
+  <text x="590" y="270" class="node" text-anchor="middle">Bound area and source scope</text>
+  <rect x="415" y="312" width="350" height="62" rx="13" fill="#f3efe4"/>
+  <text x="590" y="350" class="node" text-anchor="middle">Acquire and retain evidence</text>
+  <rect x="415" y="392" width="350" height="62" rx="13" fill="#f3efe4"/>
+  <text x="590" y="430" class="node" text-anchor="middle">Extract and normalize facts</text>
+  <rect x="415" y="472" width="350" height="62" rx="13" fill="#f3efe4"/>
+  <text x="590" y="510" class="node" text-anchor="middle">Resolve entities and publish snapshot</text>
+
+  <rect x="845" y="158" width="325" height="430" rx="22" fill="#ffffff" stroke="#b8d4e3" stroke-width="2" filter="url(#shadow)"/>
+  <text x="875" y="202" class="group">3 · query path</text>
+  <rect x="875" y="250" width="265" height="62" rx="13" fill="#e9f2ed"/>
+  <text x="1007" y="288" class="node" text-anchor="middle">Understand request</text>
+  <rect x="875" y="342" width="265" height="62" rx="13" fill="#e9f2ed"/>
+  <text x="1007" y="380" class="node" text-anchor="middle">Retrieve candidates</text>
+  <rect x="875" y="434" width="265" height="62" rx="13" fill="#e9f2ed"/>
+  <text x="1007" y="472" class="node" text-anchor="middle">Filter, rank, explain</text>
+
+  <rect x="1220" y="158" width="315" height="430" rx="22" fill="#ffffff" stroke="#b8d4e3" stroke-width="2" filter="url(#shadow)"/>
+  <text x="1250" y="202" class="group">4 · experience</text>
+  <rect x="1250" y="250" width="255" height="62" rx="13" fill="#f4e9f1"/>
+  <text x="1377" y="288" class="node" text-anchor="middle">Map and result list</text>
+  <rect x="1250" y="342" width="255" height="62" rx="13" fill="#f4e9f1"/>
+  <text x="1377" y="380" class="node" text-anchor="middle">Place, menu, evidence</text>
+  <rect x="1250" y="434" width="255" height="62" rx="13" fill="#f4e9f1"/>
+  <text x="1377" y="472" class="node" text-anchor="middle">Grounded follow-up</text>
+
+  <path d="M335 365 H385" class="line"/>
+  <path d="M795 365 H845" class="line"/>
+  <path d="M1170 365 H1220" class="line"/>
+  <text x="810" y="345" class="label" text-anchor="middle">published snapshot</text>
+  <text x="1195" y="345" class="label" text-anchor="middle">grounded results</text>
+
+  <rect x="385" y="632" width="1150" height="70" rx="18" fill="#17324d"/>
+  <text x="960" y="662" class="small inverse" text-anchor="middle">Trust layer · evidence · freshness · confidence · scope · abstention</text>
+  <text x="960" y="685" class="small inverse" text-anchor="middle">AI interprets; the application validates, filters, aggregates, and discloses.</text>
+  <path d="M590 588 V632" class="dashed"/>
+  <path d="M1007 588 V632" class="dashed"/>
+  <path d="M1377 588 V632" class="dashed"/>
+</svg>
